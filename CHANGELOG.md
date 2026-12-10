@@ -2,6 +2,17 @@
 
 All notable changes to apen-icons. This project follows [semantic versioning](https://semver.org).
 
+## 1.6.1
+
+### Fixed
+
+- `CircleArrowOutUpRight`, `DatabasePlus` and `ImageMinus`: the badge no longer collides with the outline.
+- `Image`, `ImageDown`, `ImageMinus`, `ImageOff`, `ImagePlus` and `ImageUp`: the mountain line no longer pokes out of the frame's bottom-left corner.
+- `Password` uses dots and a cursor; the asterisks merged into blobs at small sizes.
+- `Dna` is narrower with its rungs inside the strands, so the crossings stay readable.
+- `Abacus`, `Flower`, `GiftCard` and `Wheat` are spaced so their beads, petals, bow and grains no longer run together.
+- `Cctv`, `Computer`, `Broom`, `Guitar`, `LampDesk`, `Pliers` and `Usb` are redrawn to read as what they depict.
+
 ## 1.6.0
 
 400 new icons, for 1,000 in total. Six new categories: Education, Food, Health, Home, Nature and Tools. Nothing is renamed or removed.
