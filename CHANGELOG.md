@@ -2,6 +2,23 @@
 
 All notable changes to apen-icons. This project follows [semantic versioning](https://semver.org).
 
+## 1.7.0
+
+50 new icons, for 1,050 in total. Nothing is renamed or removed.
+
+### Added
+
+- **Charts:** `FunnelChart`, `Treemap`
+- **Commerce:** `Bitcoin`, `PackageCheck`
+- **Design:** `CornerRadius`, `DraftingCompass`, `SetSquare`, `SprayCan`, `SwatchBook`, `VectorSquare`
+- **Education:** `BookSearch`, `Certificate`, `Chalkboard`, `GlobeStand`, `Protractor`, `TestTube`
+- **Food:** `Avocado`, `Candy`, `Cheese`, `Cocktail`, `Popcorn`, `Popsicle`, `Strawberry`, `Taco`
+- **Health:** `ClipboardPulse`, `IvBag`, `Lungs`, `Meditation`, `Toothbrush`, `WeightScale`
+- **Home:** `Faucet`, `Kettle`, `Mirror`, `Radiator`, `Toaster`, `Toilet`, `Wardrobe`
+- **Maps:** `Bridge`, `Lighthouse`, `Road`, `SteeringWheel`, `WindTurbine`
+- **Nature:** `PalmTree`, `PottedPlant`, `Volcano`, `Whale`
+- **Tools:** `Bucket`, `Nail`, `SpiritLevel`, `Trowel`
+
 ## 1.6.1
 
 ### Fixed
