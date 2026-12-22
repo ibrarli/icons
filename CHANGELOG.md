@@ -2,6 +2,38 @@
 
 All notable changes to apen-icons. This project follows [semantic versioning](https://semver.org).
 
+## 1.8.0
+
+100 new icons, for 1,150 in total. Nothing is renamed or removed.
+
+### Added
+
+- **Actions:** `ClipboardPen`, `ClipboardPlus`, `FlipVertical`, `SearchCheck`, `SearchX`
+- **Alerts:** `BadgeInfo`, `BellCheck`, `BellX`, `OctagonX`, `SquareAlert`
+- **Arrows:** `ArrowDownFromLine`, `ArrowUpToLine`
+- **Charts:** `BoxPlot`, `RadialChart`, `StepChart`
+- **Commerce:** `CashRegister`, `CreditCardPlus`, `ScanBarcode`, `ShoppingBagCheck`, `ShoppingCartCheck`
+- **Communication:** `MessageCircleWarning`, `MessageCircleX`, `ScreenShare`, `ScreenShareOff`
+- **Design:** `BezierCurve`, `PenLine`, `PencilRuler`, `Scaling`, `SquaresUnite`
+- **Development:** `CodeXml`, `DatabaseSearch`, `DatabaseZap`, `GitPullRequestCreate`
+- **Devices:** `EthernetPort`, `HardDriveUpload`, `VrHeadset`, `WalkieTalkie`
+- **Education:** `Beaker`, `BookA`, `BookOpenCheck`, `Pi`, `Sigma`
+- **Files:** `FileDiff`, `FileKey`, `FolderCode`, `NotebookPen`, `Scroll`
+- **Food:** `Bread`, `Chili`, `Cupcake`, `Fries`, `Pear`, `Watermelon`
+- **Health:** `MortarPestle`, `Prescription`, `Ribbon`, `ScanHeart`, `Tablets`
+- **Home:** `Chair`, `Fireplace`, `Hanger`, `Iron`, `Oven`, `Stairs`
+- **Layout:** `AlignHorizontalLeft`, `AlignHorizontalRight`, `AlignVerticalBottom`, `AlignVerticalTop`
+- **Maps:** `Binoculars`, `CableCar`, `Caravan`, `EvCharger`, `Taxi`
+- **Nature:** `Bee`, `Campfire`, `Ladybug`, `Recycle`
+- **Security:** `Keyhole`, `ShieldDollar`
+- **Shapes:** `Prism`, `SquareDot`, `SquareMinus`
+- **Social:** `EmojiConfused`, `EmojiTongue`
+- **Text:** `ALargeSmall`, `ArrowDownAZ`, `ArrowDownZA`, `Heading4`
+- **Time:** `AlarmClockMinus`, `CalendarStar`, `ClockMinus`
+- **Tools:** `HexKey`, `Plunger`, `UtilityKnife`, `Wheelbarrow`
+- **Users:** `UserMail`, `UserRound`
+- **Weather:** `CloudMoonRain`, `Hurricane`, `Windsock`
+
 ## 1.7.0
 
 50 new icons, for 1,050 in total. Nothing is renamed or removed.
