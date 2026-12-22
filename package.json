@@ -1,7 +1,7 @@
 {
   "name": "apen-icons",
-  "version": "1.7.0",
-  "description": "Rounded, consistent React icons on a 24px grid by Apen Apps. 1,050 icons, one stroke style, fully tree-shakeable.",
+  "version": "1.8.0",
+  "description": "Rounded, consistent React icons on a 24px grid by Apen Apps. 1,150 icons, one stroke style, fully tree-shakeable.",
   "keywords": [
     "icons",
     "react",
