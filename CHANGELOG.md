@@ -2,6 +2,39 @@
 
 All notable changes to apen-icons. This project follows [semantic versioning](https://semver.org).
 
+## 1.10.0
+
+200 new icons, for 1,450 in total. Nothing is renamed or removed.
+
+### Added
+
+- **Actions:** `ClipboardUser`, `ScanPlus`, `ScanText`
+- **Alerts:** `BadgeStar`, `HexagonAlert`, `OctagonCheck`, `SquareHelp`, `SquareInfo`
+- **Arrows:** `ArrowLeftFromLine`, `ArrowRightFromLine`, `SquareChevronDown`, `SquareChevronLeft`, `SquareChevronRight`, `SquareChevronUp`
+- **Charts:** `LollipopChart`, `ProgressBar`, `PyramidChart`, `VennDiagram`
+- **Commerce:** `CardReader`, `CircleEuro`, `CirclePound`, `CircleYen`, `CreditCardCheck`, `Handbag`, `PackageSearch`, `ShoppingBagHeart`, `ShoppingBagMinus`, `TicketCheck`, `TicketPlus`, `TicketX`, `VendingMachine`
+- **Communication:** `Fax`, `MailHeart`, `MailPen`, `MailStar`, `MessageCircleCode`, `MessageCircleText`, `MessageSquareStar`, `Pager`, `PhoneCheck`, `PhoneX`
+- **Design:** `LineDashed`, `LineDotted`, `Opacity`
+- **Development:** `CloudLock`, `DatabaseCheck`, `DatabaseX`, `LaptopCode`, `ServerPlus`
+- **Devices:** `BatteryPlus`, `Drone`, `Earbuds`, `Gpu`, `HandheldConsole`, `MonitorCode`, `MonitorDown`, `SmartphoneCheck`, `Touchpad`, `UsbStick`
+- **Education:** `Angle`, `BookDown`, `BookStar`, `BookText`, `BookUp`, `EqualApproximately`, `GreaterThan`, `Integral`, `LessThan`, `Omega`, `PlusMinus`
+- **Files:** `FileDollar`, `FileInput`, `FilePercent`, `FileStar`, `FileTerminal`, `FileZap`, `FolderCog`, `FolderMusic`, `FolderStar`, `FolderUser`
+- **Food:** `Blender`, `CandyCane`, `Chocolate`, `Eggplant`, `HoneyJar`, `Lollipop`, `Pancakes`, `Peach`, `Pineapple`, `Pretzel`, `Pumpkin`, `RollingPin`, `Sandwich`, `Steak`, `Sushi`, `TeaBag`, `Teapot`, `Waffle`, `WaterBottle`
+- **Health:** `ClipboardHeart`, `DropletPlus`, `Kidneys`, `MonitorPulse`
+- **Home:** `Crib`, `Curtains`, `HairDryer`, `Ornament`, `SnowGlobe`, `SoapDispenser`, `Stroller`, `ToiletPaper`, `Vase`
+- **Layout:** `Columns4`, `Grid2x2Plus`, `PanelBottomClose`, `PanelBottomOpen`, `PanelTopClose`, `PanelTopOpen`, `Rows4`
+- **Maps:** `Church`, `HotAirBalloon`, `Igloo`, `MapPinStar`, `Mosque`, `Parachute`, `Submarine`, `Tractor`
+- **Media:** `Boombox`, `ImageCheck`, `ImageX`, `Metronome`, `SlidersVertical`, `Tripod`, `Trumpet`, `Turntable`, `VideoCheck`
+- **Nature:** `Bamboo`, `Bear`, `Duck`, `Fox`, `Frog`, `Jellyfish`, `Lotus`, `Octopus`, `Panda`, `Penguin`, `Pig`, `Starfish`
+- **Security:** `KeyCard`, `LockRound`, `ShieldHeart`, `ShieldStar`, `ShieldZap`
+- **Shapes:** `Cuboid`, `Kite`, `QuarterCircle`, `SquareHeart`, `SquareStar`
+- **Social:** `AmericanFootball`, `Baseball`, `Basketball`, `BowlingBall`, `ChessPawn`, `EmojiDizzy`, `EmojiKiss`, `EmojiMask`, `EmojiSleepy`, `EmojiUpsideDown`, `Golf`, `IceSkate`, `Skateboard`, `SoccerBall`, `TennisBall`, `TennisRacket`, `Whistle`
+- **Text:** `Copyright`, `DropCap`, `LetterSpacing`, `LineHeight`, `Registered`, `Signature`, `TextCursorInput`, `WholeWord`
+- **Time:** `CalendarCog`, `CalendarDown`, `CalendarUp`, `ClockArrowDown`, `ClockArrowUp`, `ClockPlay`
+- **Tools:** `Chain`, `Hook`, `PuttyKnife`, `Spring`
+- **Users:** `UserDollar`, `UserDown`, `UserRoundSearch`, `UserShield`, `UserUp`
+- **Weather:** `CloudPlus`, `Icicles`
+
 ## 1.9.0
 
 100 new icons, for 1,250 in total. Nothing is renamed or removed.
