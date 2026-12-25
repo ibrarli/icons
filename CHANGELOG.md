@@ -2,6 +2,35 @@
 
 All notable changes to apen-icons. This project follows [semantic versioning](https://semver.org).
 
+## 1.9.0
+
+100 new icons, for 1,250 in total. Nothing is renamed or removed.
+
+### Added
+
+- **Actions:** `ClipboardMinus`, `CopyMinus`
+- **Alerts:** `BadgeMinus`, `BadgeQuestion`, `DiamondAlert`, `OctagonMinus`, `OctagonPause`
+- **Arrows:** `ArrowDownNarrowWide`, `ArrowUpWideNarrow`
+- **Charts:** `AreaChartStacked`, `ComboChart`, `Heatmap`, `Histogram`, `LineChartMultiple`
+- **Commerce:** `CreditCardOff`, `HandCoins`, `PackageOpen`, `PackageX`, `ShoppingCartMinus`, `WalletCards`
+- **Communication:** `MailLock`, `MessageCircleReply`, `MessageSquareCheck`
+- **Design:** `Easel`, `Gradient`, `LayersPlus`, `LineWeight`, `PenOff`
+- **Development:** `BugPlay`, `CloudCog`, `DatabaseBackup`, `DatabaseLock`, `GitBranchMinus`, `ServerCog`
+- **Devices:** `PrinterCheck`
+- **Education:** `BookLock`, `BookMinus`, `BookUser`, `BookX`, `Divide`, `Equal`, `EqualNot`, `SquareRoot`
+- **Files:** `FileCog`, `FileUser`, `FolderKey`
+- **Food:** `Broccoli`, `CakeSlice`, `Corn`, `FryingPan`, `GlassWater`, `HotDog`, `Noodles`, `Salad`
+- **Health:** `HandHeart`, `HospitalBed`, `MedicalCross`, `PetriDish`, `TestTubes`, `Wheelchair`
+- **Home:** `Dishwasher`, `Dresser`, `Garage`, `LampCeiling`, `LampFloor`, `LightSwitch`, `Thermostat`, `Window`
+- **Maps:** `FerrisWheel`, `MapPinMinus`, `Tunnel`
+- **Nature:** `Honeycomb`, `Log`, `Owl`, `Spider`, `Sunflower`
+- **Security:** `KeySquare`
+- **Text:** `ArrowUpAZ`, `ArrowUpZA`, `Heading5`, `Heading6`
+- **Time:** `CalendarLock`, `CalendarPen`, `CalendarUser`, `ClockPause`
+- **Tools:** `Chisel`, `Clamp`, `Crowbar`, `Mallet`, `Multimeter`, `Pitchfork`, `Rake`, `WateringCan`
+- **Users:** `UserRoundCheck`, `UserRoundMinus`, `UserRoundPlus`, `UserRoundX`, `UsersRound`
+- **Weather:** `CloudRainWind`, `Snowman`
+
 ## 1.8.0
 
 100 new icons, for 1,150 in total. Nothing is renamed or removed.

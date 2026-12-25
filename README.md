@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.apenapps.com">
-    <img alt="apen-icons by Apen Apps: 1,150 rounded React icons on one 24px grid with one 2px stroke" src="https://raw.githubusercontent.com/ibrarli/icons/main/.github/assets/banner.svg" width="100%">
+    <img alt="apen-icons by Apen Apps: 1,250 rounded React icons on one 24px grid with one 2px stroke" src="https://raw.githubusercontent.com/ibrarli/icons/main/.github/assets/banner.svg" width="100%">
   </a>
 </p>
 
@@ -27,7 +27,7 @@
 npm install apen-icons
 ```
 
-Apen Icons is a set of 1,150 rounded React icons. Every icon is drawn on the same 24px grid with the same 2px rounded stroke, so they sit together in buttons, menus and dashboards.
+Apen Icons is a set of 1,250 rounded React icons. Every icon is drawn on the same 24px grid with the same 2px rounded stroke, so they sit together in buttons, menus and dashboards.
 
 - **Consistent:** one grid, one stroke and one corner style. A build step checks every icon against these rules.
 - **Tree-shakeable:** each icon is its own named export. Importing `Home` adds less than 1 KB.
@@ -121,23 +121,23 @@ An icon on its own, with no visible label, needs a name for screen readers:
 
 ## Categories
 
-1,150 icons in 26 categories. Search and filter them on the website (`npm run dev`).
+1,250 icons in 26 categories. Search and filter them on the website (`npm run dev`).
 
 | Category | Icons | Category | Icons |
 | --- | --- | --- | --- |
-| Social | 82 | Weather | 39 |
-| Arrows | 81 | Development | 36 |
-| Media | 73 | Nature | 35 |
-| Actions | 66 | Food | 34 |
-| Layout | 63 | Users | 34 |
-| Devices | 57 | Home | 33 |
-| Communication | 56 | Time | 31 |
-| Files | 55 | Design | 29 |
-| Maps | 49 | Charts | 28 |
-| Text | 43 | Tools | 28 |
-| Commerce | 42 | Alerts | 26 |
-| Security | 41 | Health | 26 |
-| Shapes | 40 | Education | 23 |
+| Arrows | 83 | Security | 42 |
+| Social | 82 | Home | 41 |
+| Media | 73 | Weather | 41 |
+| Actions | 68 | Nature | 40 |
+| Layout | 63 | Shapes | 40 |
+| Communication | 59 | Users | 39 |
+| Devices | 58 | Tools | 36 |
+| Files | 58 | Time | 35 |
+| Maps | 52 | Design | 34 |
+| Commerce | 48 | Charts | 33 |
+| Text | 47 | Health | 32 |
+| Development | 42 | Alerts | 31 |
+| Food | 42 | Education | 31 |
 
 The category, search tags and first version of every icon are in `apen-icons/meta.json`, which is handy for building your own icon picker:
 
